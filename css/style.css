@@ -89,3 +89,13 @@ header {
     color: white;
     background-color: chocolate;
 }
+.hero{
+  width:100%;
+  height:100vh;
+  background-image:url("rasm.jpg");
+  background-size:cover;
+  background-position:center;
+}
+body{
+  margin:0;
+}
